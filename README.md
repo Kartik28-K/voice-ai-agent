@@ -331,7 +331,7 @@ YouTube Link
 A detailed explanation of the system architecture and development process is available here:
 
 ```
-Article Link
+https://medium.com/@kartikkumar2852003/building-a-voice-controlled-local-ai-agent-with-whisper-ollama-and-streamlit-50dd8f669233
 ```
 
 ---
