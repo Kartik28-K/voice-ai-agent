@@ -321,7 +321,7 @@ Possible enhancements:
 A short demo video showcasing the system functionality can be found here:
 
 ```
-YouTube Link
+https://www.youtube.com/watch?v=eJ9lcSyK22w
 ```
 
 ---
